@@ -212,7 +212,7 @@ function App() {
             Developed for the NASA International Space Apps Challenge 2025
         </p>
         <a 
-            href="https://github.com/kaikinattandossantos/NASA_Hacka"
+            href="https://github.com/paulotruly/Echo_NASAChallenge.git"
             target='_blank' 
             className='text-xs underline hover:text-white transition-colors duration-300'
         > 
